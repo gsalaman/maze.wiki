@@ -8,3 +8,6 @@ I'm gonna use the one-char input that I did on the simple pi matrix, as that way
 
 (At this point, I tested the simple maze, two rooms, and some navigation.  Just using prints...no matrix.)
 
+From a graphics perspective, I'm gonna start 2d...view from above.  Use the maze structure to display the full maze on the screen.  To do so, I'm gonna define each room as a box, and draw north/south/east/west walls as a line on the appropriate side of the box.  Yes, this means I'll get double lines for each wall, but I think that's actually desirable...that will help me make sure that there are no "one way" passages.
+
+I'll draw an image (maybe start blue box) for the player and another image (green circle?) for the target.  The cool thing here is that I can define those images (and two corresponding erase images) once, and then move and draw the without having to render the entire maze again.
