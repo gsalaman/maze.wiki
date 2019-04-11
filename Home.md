@@ -11,3 +11,7 @@ I'm gonna use the one-char input that I did on the simple pi matrix, as that way
 From a graphics perspective, I'm gonna start 2d...view from above.  Use the maze structure to display the full maze on the screen.  To do so, I'm gonna define each room as a box, and draw north/south/east/west walls as a line on the appropriate side of the box.  Yes, this means I'll get double lines for each wall, but I think that's actually desirable...that will help me make sure that there are no "one way" passages.
 
 I'll draw an image (maybe start blue box) for the player and another image (green circle?) for the target.  The cool thing here is that I can define those images (and two corresponding erase images) once, and then move and draw the without having to render the entire maze again.
+
+Now, some numerology.  First cut is going to be a 4x4.  64 pixel square means 16 pixels per room.  Outer boundary is for walls, then at least one blank space.  Means 14 pixels at the most for the sprites...but I think I'm gonna do less...maybe 10?
+
+For the motion, I'm gonna start with a "jump"...erase current char, then draw new one.  Then later I can improve it so the character moves row-by-row (or column by column) to it's new destination. 
